@@ -1,0 +1,1 @@
+let email = prompt ("Escriba su email ");
